@@ -1,4 +1,4 @@
-# Customer Segmentation & Lookalike Audience Strategy
+# E-commerce Customer Segmentation & Lookalike Targeting
 
 A user growth analytics case study using public ecommerce behavioral data.
 
